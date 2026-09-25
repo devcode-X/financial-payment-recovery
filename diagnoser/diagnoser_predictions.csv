@@ -1,0 +1,101 @@
+record_id,decline_reason_code,account_status,predicted_action,true_best_action,is_correct,rationale,is_fallback
+holdout-0000,LIMIT_EXCEEDED,active,retry_scheduled,retry_scheduled,True,Recurring limit ceiling exceeded; scheduled re-presentation required.,False
+holdout-0001,ISSUER_DOWN,active,retry_now,retry_now,True,Core banking / NPCI switch latency; execute immediate retry via secondary gateway route.,False
+holdout-0002,INVALID_CVV,active,nudge_update_method,nudge_update_method,True,Card re-authentication failed; prompt customer to update payment details.,False
+holdout-0003,INSUFFICIENT_FUNDS,closed,write_off,write_off,True,Account status is closed; permanent non-recovery.,False
+holdout-0004,BANK_DECLINED_GENERIC,active,retry_scheduled,escalate_human_review,False,"Gemini 3.5 Flash Lite (funds): Given the active account status, long tenure, and lack of prior failures, a generic bank decline on the first attempt with no historical friction strongly points to insufficient funds at the time of the charge.",False
+holdout-0005,MANDATE_REVOKED,active,nudge_remandate,nudge_remandate,True,Mandate authorization canceled; request fresh e-mandate / UPI Autopay consent.,False
+holdout-0006,CARD_BLOCKED,active,escalate_human_review,nudge_update_method,False,"The synthetic ground truth routes all instrument-category declines (including CARD_BLOCKED) to nudge_update_method. We deliberately override this for CARD_BLOCKED specifically, since a blocked card cannot be resolved by asking the customer to update it — escalation to human review is the more defensible real-world action. This divergence from ground truth is intentional domain judgment, not a model failure.",False
+holdout-0007,BANK_DECLINED_GENERIC,active,retry_scheduled,escalate_human_review,False,"Gemini 3.5 Flash Lite (funds): Given the active account status, early tenure, and repeated failures despite a generic bank decline, the root cause is most likely insufficient funds or soft decline due to balance limits.",False
+holdout-0008,NETWORK_TIMEOUT,active,retry_now,retry_now,True,Gateway switch network timeout; execute immediate retry via secondary gateway route.,False
+holdout-0009,CARD_EXPIRED,active,nudge_update_method,nudge_update_method,True,Payment card token expired; dispatch hosted checkout update nudge.,False
+holdout-0010,NETWORK_TIMEOUT,active,retry_now,retry_now,True,Gateway switch network timeout; execute immediate retry via secondary gateway route.,False
+holdout-0011,INSUFFICIENT_FUNDS,active,retry_scheduled,retry_scheduled,True,Funds constraint; scheduled retry aligned with customer billing/salary window.,False
+holdout-0012,NETWORK_TIMEOUT,closed,write_off,write_off,True,Account status is closed; permanent non-recovery.,False
+holdout-0013,ISSUER_DOWN,active,retry_now,retry_now,True,Core banking / NPCI switch latency; execute immediate retry via secondary gateway route.,False
+holdout-0014,CARD_EXPIRED,closed,write_off,write_off,True,Account status is closed; permanent non-recovery.,False
+holdout-0015,BANK_DECLINED_GENERIC,closed,write_off,write_off,True,Account status is closed; permanent non-recovery.,False
+holdout-0016,NETWORK_TIMEOUT,dormant,retry_now,retry_now,True,Gateway switch network timeout; execute immediate retry via secondary gateway route.,False
+holdout-0017,LIMIT_EXCEEDED,dormant,retry_scheduled,retry_scheduled,True,Recurring limit ceiling exceeded; scheduled re-presentation required.,False
+holdout-0018,MANDATE_REVOKED,active,nudge_remandate,nudge_remandate,True,Mandate authorization canceled; request fresh e-mandate / UPI Autopay consent.,False
+holdout-0019,INSUFFICIENT_FUNDS,active,retry_scheduled,retry_scheduled,True,Funds constraint; scheduled retry aligned with customer billing/salary window.,False
+holdout-0020,NETWORK_TIMEOUT,closed,write_off,write_off,True,Account status is closed; permanent non-recovery.,False
+holdout-0021,INVALID_CVV,active,nudge_update_method,nudge_update_method,True,Card re-authentication failed; prompt customer to update payment details.,False
+holdout-0022,INVALID_CVV,dormant,nudge_update_method,nudge_update_method,True,Card re-authentication failed; prompt customer to update payment details.,False
+holdout-0023,CARD_EXPIRED,active,nudge_update_method,nudge_update_method,True,Payment card token expired; dispatch hosted checkout update nudge.,False
+holdout-0024,CARD_EXPIRED,active,nudge_update_method,nudge_update_method,True,Payment card token expired; dispatch hosted checkout update nudge.,False
+holdout-0025,INSUFFICIENT_FUNDS,active,retry_scheduled,retry_scheduled,True,Funds constraint; scheduled retry aligned with customer billing/salary window.,False
+holdout-0026,ISSUER_DOWN,active,retry_now,retry_now,True,Core banking / NPCI switch latency; execute immediate retry via secondary gateway route.,False
+holdout-0027,MANDATE_REVOKED,closed,write_off,write_off,True,Account status is closed; permanent non-recovery.,False
+holdout-0028,CARD_EXPIRED,active,nudge_update_method,nudge_update_method,True,Payment card token expired; dispatch hosted checkout update nudge.,False
+holdout-0029,INSUFFICIENT_FUNDS,active,retry_scheduled,retry_scheduled,True,Funds constraint; scheduled retry aligned with customer billing/salary window.,False
+holdout-0030,CARD_EXPIRED,active,nudge_update_method,nudge_update_method,True,Payment card token expired; dispatch hosted checkout update nudge.,False
+holdout-0031,INSUFFICIENT_FUNDS,active,retry_scheduled,retry_scheduled,True,Funds constraint; scheduled retry aligned with customer billing/salary window.,False
+holdout-0032,INSUFFICIENT_FUNDS,active,retry_scheduled,retry_scheduled,True,Funds constraint; scheduled retry aligned with customer billing/salary window.,False
+holdout-0033,LIMIT_EXCEEDED,dormant,retry_scheduled,retry_scheduled,True,Recurring limit ceiling exceeded; scheduled re-presentation required.,False
+holdout-0034,LIMIT_EXCEEDED,active,retry_scheduled,retry_scheduled,True,Recurring limit ceiling exceeded; scheduled re-presentation required.,False
+holdout-0035,BANK_DECLINED_GENERIC,dormant,escalate_human_review,escalate_human_review,True,Fallback rule: Gemini API unavailable or rate-limited; safely defaulted to human review.,True
+holdout-0036,INSUFFICIENT_FUNDS,active,retry_scheduled,retry_scheduled,True,Funds constraint; scheduled retry aligned with customer billing/salary window.,False
+holdout-0037,NETWORK_TIMEOUT,active,retry_now,retry_now,True,Gateway switch network timeout; execute immediate retry via secondary gateway route.,False
+holdout-0038,INVALID_CVV,active,nudge_update_method,nudge_update_method,True,Card re-authentication failed; prompt customer to update payment details.,False
+holdout-0039,NETWORK_TIMEOUT,active,retry_now,retry_now,True,Gateway switch network timeout; execute immediate retry via secondary gateway route.,False
+holdout-0040,INSUFFICIENT_FUNDS,active,retry_scheduled,retry_scheduled,True,Funds constraint; scheduled retry aligned with customer billing/salary window.,False
+holdout-0041,CARD_EXPIRED,dormant,nudge_update_method,nudge_update_method,True,Payment card token expired; dispatch hosted checkout update nudge.,False
+holdout-0042,INVALID_CVV,active,nudge_update_method,nudge_update_method,True,Card re-authentication failed; prompt customer to update payment details.,False
+holdout-0043,INSUFFICIENT_FUNDS,closed,write_off,write_off,True,Account status is closed; permanent non-recovery.,False
+holdout-0044,NETWORK_TIMEOUT,active,retry_now,retry_now,True,Gateway switch network timeout; execute immediate retry via secondary gateway route.,False
+holdout-0045,CARD_EXPIRED,dormant,nudge_update_method,nudge_update_method,True,Payment card token expired; dispatch hosted checkout update nudge.,False
+holdout-0046,CARD_EXPIRED,active,nudge_update_method,nudge_update_method,True,Payment card token expired; dispatch hosted checkout update nudge.,False
+holdout-0047,INVALID_CVV,closed,write_off,write_off,True,Account status is closed; permanent non-recovery.,False
+holdout-0048,INSUFFICIENT_FUNDS,closed,write_off,write_off,True,Account status is closed; permanent non-recovery.,False
+holdout-0049,INVALID_CVV,active,nudge_update_method,nudge_update_method,True,Card re-authentication failed; prompt customer to update payment details.,False
+holdout-0050,BANK_DECLINED_GENERIC,active,escalate_human_review,escalate_human_review,True,Fallback rule: Gemini API unavailable or rate-limited; safely defaulted to human review.,True
+holdout-0051,CARD_EXPIRED,dormant,nudge_update_method,nudge_update_method,True,Payment card token expired; dispatch hosted checkout update nudge.,False
+holdout-0052,INSUFFICIENT_FUNDS,active,retry_scheduled,retry_scheduled,True,Funds constraint; scheduled retry aligned with customer billing/salary window.,False
+holdout-0053,INSUFFICIENT_FUNDS,active,retry_scheduled,retry_scheduled,True,Funds constraint; scheduled retry aligned with customer billing/salary window.,False
+holdout-0054,NETWORK_TIMEOUT,active,retry_now,retry_now,True,Gateway switch network timeout; execute immediate retry via secondary gateway route.,False
+holdout-0055,CARD_EXPIRED,closed,write_off,write_off,True,Account status is closed; permanent non-recovery.,False
+holdout-0056,CARD_EXPIRED,dormant,nudge_update_method,nudge_update_method,True,Payment card token expired; dispatch hosted checkout update nudge.,False
+holdout-0057,ISSUER_DOWN,active,retry_now,retry_now,True,Core banking / NPCI switch latency; execute immediate retry via secondary gateway route.,False
+holdout-0058,CARD_EXPIRED,dormant,nudge_update_method,nudge_update_method,True,Payment card token expired; dispatch hosted checkout update nudge.,False
+holdout-0059,BANK_DECLINED_GENERIC,active,escalate_human_review,escalate_human_review,True,Fallback rule: Gemini API unavailable or rate-limited; safely defaulted to human review.,True
+holdout-0060,BANK_DECLINED_GENERIC,active,retry_scheduled,escalate_human_review,False,"Gemini 3.5 Flash Lite (funds): Given the active account status, low retry count, and generic bank decline on a recent subscription, the most likely underlying cause is insufficient funds in the customer's account.",False
+holdout-0061,LIMIT_EXCEEDED,dormant,retry_scheduled,retry_scheduled,True,Recurring limit ceiling exceeded; scheduled re-presentation required.,False
+holdout-0062,MANDATE_REVOKED,active,nudge_remandate,nudge_remandate,True,Mandate authorization canceled; request fresh e-mandate / UPI Autopay consent.,False
+holdout-0063,ISSUER_DOWN,closed,write_off,write_off,True,Account status is closed; permanent non-recovery.,False
+holdout-0064,INVALID_CVV,closed,write_off,write_off,True,Account status is closed; permanent non-recovery.,False
+holdout-0065,MANDATE_REVOKED,dormant,nudge_remandate,nudge_remandate,True,Mandate authorization canceled; request fresh e-mandate / UPI Autopay consent.,False
+holdout-0066,CARD_BLOCKED,dormant,escalate_human_review,nudge_update_method,False,"The synthetic ground truth routes all instrument-category declines (including CARD_BLOCKED) to nudge_update_method. We deliberately override this for CARD_BLOCKED specifically, since a blocked card cannot be resolved by asking the customer to update it — escalation to human review is the more defensible real-world action. This divergence from ground truth is intentional domain judgment, not a model failure.",False
+holdout-0067,BANK_DECLINED_GENERIC,active,retry_scheduled,escalate_human_review,False,"Gemini 3.5 Flash Lite (funds): Given the active account status, established tenure, and ambiguous generic bank decline with past failures, the most probable underlying cause is insufficient funds in the customer's account.",False
+holdout-0068,CARD_BLOCKED,dormant,escalate_human_review,nudge_update_method,False,"The synthetic ground truth routes all instrument-category declines (including CARD_BLOCKED) to nudge_update_method. We deliberately override this for CARD_BLOCKED specifically, since a blocked card cannot be resolved by asking the customer to update it — escalation to human review is the more defensible real-world action. This divergence from ground truth is intentional domain judgment, not a model failure.",False
+holdout-0069,MANDATE_REVOKED,active,nudge_remandate,nudge_remandate,True,Mandate authorization canceled; request fresh e-mandate / UPI Autopay consent.,False
+holdout-0070,INVALID_CVV,closed,write_off,write_off,True,Account status is closed; permanent non-recovery.,False
+holdout-0071,CARD_BLOCKED,active,escalate_human_review,nudge_update_method,False,"The synthetic ground truth routes all instrument-category declines (including CARD_BLOCKED) to nudge_update_method. We deliberately override this for CARD_BLOCKED specifically, since a blocked card cannot be resolved by asking the customer to update it — escalation to human review is the more defensible real-world action. This divergence from ground truth is intentional domain judgment, not a model failure.",False
+holdout-0072,CARD_BLOCKED,active,escalate_human_review,nudge_update_method,False,"The synthetic ground truth routes all instrument-category declines (including CARD_BLOCKED) to nudge_update_method. We deliberately override this for CARD_BLOCKED specifically, since a blocked card cannot be resolved by asking the customer to update it — escalation to human review is the more defensible real-world action. This divergence from ground truth is intentional domain judgment, not a model failure.",False
+holdout-0073,BANK_DECLINED_GENERIC,active,retry_scheduled,escalate_human_review,False,"Gemini 3.5 Flash Lite (funds): Given that the account is active, tenure is short, and the bank returned a generic decline after multiple retries, insufficient funds is the most probable underlying cause.",False
+holdout-0074,INSUFFICIENT_FUNDS,active,retry_scheduled,retry_scheduled,True,Funds constraint; scheduled retry aligned with customer billing/salary window.,False
+holdout-0075,INSUFFICIENT_FUNDS,dormant,retry_scheduled,retry_scheduled,True,Funds constraint; scheduled retry aligned with customer billing/salary window.,False
+holdout-0076,INVALID_CVV,active,nudge_update_method,nudge_update_method,True,Card re-authentication failed; prompt customer to update payment details.,False
+holdout-0077,CARD_EXPIRED,active,nudge_update_method,nudge_update_method,True,Payment card token expired; dispatch hosted checkout update nudge.,False
+holdout-0078,CARD_EXPIRED,active,nudge_update_method,nudge_update_method,True,Payment card token expired; dispatch hosted checkout update nudge.,False
+holdout-0079,INSUFFICIENT_FUNDS,closed,write_off,write_off,True,Account status is closed; permanent non-recovery.,False
+holdout-0080,NETWORK_TIMEOUT,closed,write_off,write_off,True,Account status is closed; permanent non-recovery.,False
+holdout-0081,LIMIT_EXCEEDED,active,retry_scheduled,retry_scheduled,True,Recurring limit ceiling exceeded; scheduled re-presentation required.,False
+holdout-0082,INSUFFICIENT_FUNDS,active,retry_scheduled,retry_scheduled,True,Funds constraint; scheduled retry aligned with customer billing/salary window.,False
+holdout-0083,ISSUER_DOWN,active,retry_now,retry_now,True,Core banking / NPCI switch latency; execute immediate retry via secondary gateway route.,False
+holdout-0084,MANDATE_REVOKED,active,nudge_remandate,nudge_remandate,True,Mandate authorization canceled; request fresh e-mandate / UPI Autopay consent.,False
+holdout-0085,INVALID_CVV,active,nudge_update_method,nudge_update_method,True,Card re-authentication failed; prompt customer to update payment details.,False
+holdout-0086,INSUFFICIENT_FUNDS,closed,write_off,write_off,True,Account status is closed; permanent non-recovery.,False
+holdout-0087,NETWORK_TIMEOUT,dormant,retry_now,retry_now,True,Gateway switch network timeout; execute immediate retry via secondary gateway route.,False
+holdout-0088,ISSUER_DOWN,active,retry_now,retry_now,True,Core banking / NPCI switch latency; execute immediate retry via secondary gateway route.,False
+holdout-0089,ISSUER_DOWN,active,retry_now,retry_now,True,Core banking / NPCI switch latency; execute immediate retry via secondary gateway route.,False
+holdout-0090,INSUFFICIENT_FUNDS,dormant,retry_scheduled,retry_scheduled,True,Funds constraint; scheduled retry aligned with customer billing/salary window.,False
+holdout-0091,LIMIT_EXCEEDED,closed,write_off,write_off,True,Account status is closed; permanent non-recovery.,False
+holdout-0092,INVALID_CVV,active,nudge_update_method,nudge_update_method,True,Card re-authentication failed; prompt customer to update payment details.,False
+holdout-0093,MANDATE_REVOKED,active,nudge_remandate,nudge_remandate,True,Mandate authorization canceled; request fresh e-mandate / UPI Autopay consent.,False
+holdout-0094,INSUFFICIENT_FUNDS,dormant,retry_scheduled,retry_scheduled,True,Funds constraint; scheduled retry aligned with customer billing/salary window.,False
+holdout-0095,INSUFFICIENT_FUNDS,active,retry_scheduled,retry_scheduled,True,Funds constraint; scheduled retry aligned with customer billing/salary window.,False
+holdout-0096,INSUFFICIENT_FUNDS,active,retry_scheduled,retry_scheduled,True,Funds constraint; scheduled retry aligned with customer billing/salary window.,False
+holdout-0097,CARD_EXPIRED,closed,write_off,write_off,True,Account status is closed; permanent non-recovery.,False
+holdout-0098,FRAUD_SUSPECTED,closed,write_off,write_off,True,Account status is closed; permanent non-recovery.,False
+holdout-0099,MANDATE_REVOKED,active,nudge_remandate,nudge_remandate,True,Mandate authorization canceled; request fresh e-mandate / UPI Autopay consent.,False
