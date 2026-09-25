@@ -1,0 +1,187 @@
+record_id,split,final_action,failure_timestamp,deadline,grace_period_days,true_days_to_recovery,promise_state,stopping_rule_fired,p2p_detail
+train-0000,train,retry_scheduled,2026-08-16T20:00:00,+3 days from failure,3,3.0,"promise kept, recovered on day 3",False,Customer fulfilled payment within 3-day window (Day 3). Full amount collected.
+train-0007,train,nudge_update_method,2026-08-17T02:00:00,+5 days from failure,5,2.0,"promise kept, recovered on day 2",False,Customer fulfilled payment within 5-day window (Day 2). Full amount collected.
+train-0008,train,retry_scheduled,2026-08-20T02:00:00,+3 days from failure,3,3.0,"promise kept, recovered on day 3",False,Customer fulfilled payment within 3-day window (Day 3). Full amount collected.
+train-0011,train,nudge_update_method,2026-08-13T14:00:00,+5 days from failure,5,3.0,"promise kept, recovered on day 3",False,Customer fulfilled payment within 5-day window (Day 3). Full amount collected.
+train-0012,train,nudge_remandate,2026-08-12T22:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0013,train,nudge_update_method,2026-08-03T05:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0014,train,retry_scheduled,2026-08-12T11:00:00,+3 days from failure,3,5.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0016,train,nudge_update_method,2026-08-19T05:00:00,+5 days from failure,5,2.0,"promise kept, recovered on day 2",False,Customer fulfilled payment within 5-day window (Day 2). Full amount collected.
+train-0021,train,retry_scheduled,2026-08-09T02:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0022,train,nudge_update_method,2026-08-12T07:00:00,+5 days from failure,5,5.0,"promise kept, recovered on day 5",False,Customer fulfilled payment within 5-day window (Day 5). Full amount collected.
+train-0024,train,nudge_update_method,2026-08-13T13:00:00,+5 days from failure,5,4.0,"promise kept, recovered on day 4",False,Customer fulfilled payment within 5-day window (Day 4). Full amount collected.
+train-0025,train,nudge_update_method,2026-08-02T05:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0026,train,retry_scheduled,2026-08-11T18:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0027,train,nudge_update_method,2026-08-08T04:00:00,+5 days from failure,5,8.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0031,train,nudge_remandate,2026-08-15T02:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0032,train,retry_scheduled,2026-08-20T03:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0033,train,nudge_update_method,2026-08-09T02:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0034,train,retry_scheduled,2026-08-20T11:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0036,train,nudge_update_method,2026-08-01T00:00:00,+5 days from failure,5,10.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0038,train,nudge_update_method,2026-08-04T12:00:00,+5 days from failure,5,11.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0041,train,retry_scheduled,2026-08-04T09:00:00,+3 days from failure,3,6.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0042,train,nudge_update_method,2026-08-12T14:00:00,+5 days from failure,5,8.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0043,train,nudge_remandate,2026-08-18T12:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0044,train,nudge_update_method,2026-08-15T07:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0045,train,retry_scheduled,2026-08-11T23:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0046,train,nudge_update_method,2026-08-10T03:00:00,+5 days from failure,5,6.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0048,train,retry_scheduled,2026-08-06T17:00:00,+3 days from failure,3,3.0,"promise kept, recovered on day 3",False,Customer fulfilled payment within 3-day window (Day 3). Full amount collected.
+train-0049,train,retry_scheduled,2026-08-19T20:00:00,+3 days from failure,3,4.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0051,train,nudge_update_method,2026-08-04T16:00:00,+5 days from failure,5,9.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0056,train,nudge_update_method,2026-08-19T07:00:00,+5 days from failure,5,6.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0057,train,nudge_update_method,2026-08-15T12:00:00,+5 days from failure,5,3.0,"promise kept, recovered on day 3",False,Customer fulfilled payment within 5-day window (Day 3). Full amount collected.
+train-0059,train,nudge_update_method,2026-08-18T21:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0061,train,retry_scheduled,2026-08-03T18:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0063,train,nudge_update_method,2026-08-08T06:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0064,train,retry_scheduled,2026-08-17T14:00:00,+3 days from failure,3,2.0,"promise kept, recovered on day 2",False,Customer fulfilled payment within 3-day window (Day 2). Full amount collected.
+train-0065,train,nudge_update_method,2026-08-13T01:00:00,+5 days from failure,5,2.0,"promise kept, recovered on day 2",False,Customer fulfilled payment within 5-day window (Day 2). Full amount collected.
+train-0066,train,retry_scheduled,2026-08-05T16:00:00,+3 days from failure,3,6.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0069,train,retry_scheduled,2026-08-16T03:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0070,train,nudge_remandate,2026-08-12T21:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0072,train,nudge_update_method,2026-08-12T03:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0073,train,retry_scheduled,2026-08-08T08:00:00,+3 days from failure,3,6.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0077,train,retry_scheduled,2026-08-07T06:00:00,+3 days from failure,3,6.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0078,train,nudge_remandate,2026-08-20T21:00:00,+5 days from failure,5,3.0,"promise kept, recovered on day 3",False,Customer fulfilled payment within 5-day window (Day 3). Full amount collected.
+train-0079,train,retry_scheduled,2026-08-09T02:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0080,train,nudge_remandate,2026-08-15T07:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0081,train,retry_scheduled,2026-08-14T09:00:00,+3 days from failure,3,2.0,"promise kept, recovered on day 2",False,Customer fulfilled payment within 3-day window (Day 2). Full amount collected.
+train-0084,train,nudge_update_method,2026-08-07T23:00:00,+5 days from failure,5,6.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0087,train,retry_scheduled,2026-08-14T14:00:00,+3 days from failure,3,4.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0088,train,nudge_update_method,2026-08-18T10:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0089,train,nudge_update_method,2026-08-15T07:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0090,train,nudge_update_method,2026-08-14T07:00:00,+5 days from failure,5,2.0,"promise kept, recovered on day 2",False,Customer fulfilled payment within 5-day window (Day 2). Full amount collected.
+train-0091,train,retry_scheduled,2026-08-06T16:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0092,train,nudge_remandate,2026-08-11T09:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0093,train,nudge_update_method,2026-08-17T08:00:00,+5 days from failure,5,6.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0095,train,nudge_update_method,2026-08-07T05:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0096,train,retry_scheduled,2026-08-09T06:00:00,+3 days from failure,3,6.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0097,train,retry_scheduled,2026-08-11T13:00:00,+3 days from failure,3,2.0,"promise kept, recovered on day 2",False,Customer fulfilled payment within 3-day window (Day 2). Full amount collected.
+train-0100,train,retry_scheduled,2026-08-01T03:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0102,train,nudge_update_method,2026-08-01T19:00:00,+5 days from failure,5,8.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0103,train,retry_scheduled,2026-08-05T06:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0105,train,retry_scheduled,2026-08-07T20:00:00,+3 days from failure,3,1.0,"promise kept, recovered on day 1",False,Customer fulfilled payment within 3-day window (Day 1). Full amount collected.
+train-0107,train,nudge_update_method,2026-08-18T05:00:00,+5 days from failure,5,2.0,"promise kept, recovered on day 2",False,Customer fulfilled payment within 5-day window (Day 2). Full amount collected.
+train-0109,train,retry_scheduled,2026-08-02T13:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0111,train,nudge_update_method,2026-08-08T11:00:00,+5 days from failure,5,5.0,"promise kept, recovered on day 5",False,Customer fulfilled payment within 5-day window (Day 5). Full amount collected.
+train-0112,train,nudge_update_method,2026-08-15T18:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0115,train,retry_scheduled,2026-08-03T02:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0117,train,nudge_remandate,2026-08-03T00:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0118,train,nudge_update_method,2026-08-09T23:00:00,+5 days from failure,5,7.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0121,train,nudge_update_method,2026-08-04T02:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0123,train,nudge_update_method,2026-08-17T14:00:00,+5 days from failure,5,5.0,"promise kept, recovered on day 5",False,Customer fulfilled payment within 5-day window (Day 5). Full amount collected.
+train-0124,train,nudge_update_method,2026-08-04T03:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0125,train,nudge_remandate,2026-08-05T20:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0126,train,nudge_remandate,2026-08-15T18:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0128,train,retry_scheduled,2026-08-13T10:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0133,train,nudge_update_method,2026-08-18T08:00:00,+5 days from failure,5,7.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0136,train,nudge_update_method,2026-08-15T01:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0137,train,retry_scheduled,2026-08-16T03:00:00,+3 days from failure,3,6.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0140,train,nudge_update_method,2026-08-13T03:00:00,+5 days from failure,5,6.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0149,train,retry_scheduled,2026-08-08T17:00:00,+3 days from failure,3,4.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0151,train,nudge_update_method,2026-08-20T13:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0153,train,retry_scheduled,2026-08-15T08:00:00,+3 days from failure,3,1.0,"promise kept, recovered on day 1",False,Customer fulfilled payment within 3-day window (Day 1). Full amount collected.
+train-0154,train,retry_scheduled,2026-08-07T21:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0155,train,nudge_update_method,2026-08-06T10:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0156,train,retry_scheduled,2026-08-09T07:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0157,train,nudge_update_method,2026-08-19T15:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0158,train,retry_scheduled,2026-08-10T03:00:00,+3 days from failure,3,1.0,"promise kept, recovered on day 1",False,Customer fulfilled payment within 3-day window (Day 1). Full amount collected.
+train-0159,train,retry_scheduled,2026-08-04T07:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0160,train,retry_scheduled,2026-08-13T13:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0163,train,nudge_update_method,2026-08-20T07:00:00,+5 days from failure,5,4.0,"promise kept, recovered on day 4",False,Customer fulfilled payment within 5-day window (Day 4). Full amount collected.
+train-0164,train,nudge_update_method,2026-08-04T16:00:00,+5 days from failure,5,6.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0166,train,nudge_update_method,2026-08-08T07:00:00,+5 days from failure,5,6.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0167,train,retry_scheduled,2026-08-04T01:00:00,+3 days from failure,3,4.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0168,train,nudge_update_method,2026-08-01T12:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0171,train,nudge_update_method,2026-08-08T14:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0172,train,nudge_update_method,2026-08-14T09:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0173,train,nudge_update_method,2026-08-14T16:00:00,+5 days from failure,5,6.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0175,train,nudge_update_method,2026-08-10T00:00:00,+5 days from failure,5,5.0,"promise kept, recovered on day 5",False,Customer fulfilled payment within 5-day window (Day 5). Full amount collected.
+train-0176,train,retry_scheduled,2026-08-20T14:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0177,train,retry_scheduled,2026-08-16T08:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0178,train,nudge_update_method,2026-08-20T06:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0179,train,nudge_update_method,2026-08-03T06:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0180,train,nudge_remandate,2026-08-10T04:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0181,train,nudge_update_method,2026-08-01T21:00:00,+5 days from failure,5,9.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0183,train,nudge_update_method,2026-08-01T06:00:00,+5 days from failure,5,2.0,"promise kept, recovered on day 2",False,Customer fulfilled payment within 5-day window (Day 2). Full amount collected.
+train-0184,train,nudge_update_method,2026-08-07T07:00:00,+5 days from failure,5,8.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0185,train,nudge_update_method,2026-08-16T11:00:00,+5 days from failure,5,10.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0186,train,retry_scheduled,2026-08-06T15:00:00,+3 days from failure,3,5.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0188,train,nudge_update_method,2026-08-09T01:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0191,train,retry_scheduled,2026-08-03T06:00:00,+3 days from failure,3,2.0,"promise kept, recovered on day 2",False,Customer fulfilled payment within 3-day window (Day 2). Full amount collected.
+train-0193,train,retry_scheduled,2026-08-09T20:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0194,train,retry_scheduled,2026-08-19T11:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0195,train,nudge_update_method,2026-08-06T16:00:00,+5 days from failure,5,4.0,"promise kept, recovered on day 4",False,Customer fulfilled payment within 5-day window (Day 4). Full amount collected.
+train-0196,train,nudge_update_method,2026-08-19T19:00:00,+5 days from failure,5,9.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0201,train,nudge_update_method,2026-08-04T06:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0202,train,nudge_remandate,2026-08-02T03:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0204,train,retry_scheduled,2026-08-07T00:00:00,+3 days from failure,3,4.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0205,train,nudge_update_method,2026-08-04T06:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0212,train,nudge_update_method,2026-08-20T16:00:00,+5 days from failure,5,7.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0213,train,retry_scheduled,2026-08-19T12:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0214,train,nudge_update_method,2026-08-18T19:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0215,train,nudge_update_method,2026-08-04T08:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0216,train,nudge_update_method,2026-08-19T23:00:00,+5 days from failure,5,3.0,"promise kept, recovered on day 3",False,Customer fulfilled payment within 5-day window (Day 3). Full amount collected.
+train-0221,train,nudge_remandate,2026-08-13T07:00:00,+5 days from failure,5,7.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0224,train,retry_scheduled,2026-08-01T17:00:00,+3 days from failure,3,2.0,"promise kept, recovered on day 2",False,Customer fulfilled payment within 3-day window (Day 2). Full amount collected.
+train-0225,train,nudge_update_method,2026-08-15T21:00:00,+5 days from failure,5,5.0,"promise kept, recovered on day 5",False,Customer fulfilled payment within 5-day window (Day 5). Full amount collected.
+train-0231,train,retry_scheduled,2026-08-08T21:00:00,+3 days from failure,3,5.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0232,train,nudge_update_method,2026-08-11T16:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0233,train,retry_scheduled,2026-08-05T11:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0234,train,nudge_update_method,2026-08-01T20:00:00,+5 days from failure,5,8.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0235,train,retry_scheduled,2026-08-02T05:00:00,+3 days from failure,3,5.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0237,train,retry_scheduled,2026-08-12T06:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0238,train,nudge_remandate,2026-08-18T08:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0239,train,retry_scheduled,2026-08-12T21:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0242,train,retry_scheduled,2026-08-12T22:00:00,+3 days from failure,3,4.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+train-0244,train,retry_scheduled,2026-08-01T10:00:00,+3 days from failure,3,1.0,"promise kept, recovered on day 1",False,Customer fulfilled payment within 3-day window (Day 1). Full amount collected.
+train-0245,train,nudge_update_method,2026-08-20T23:00:00,+5 days from failure,5,2.0,"promise kept, recovered on day 2",False,Customer fulfilled payment within 5-day window (Day 2). Full amount collected.
+train-0246,train,nudge_update_method,2026-08-10T08:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0247,train,nudge_update_method,2026-08-05T14:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0248,train,nudge_update_method,2026-08-19T04:00:00,+5 days from failure,5,9.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+train-0249,train,nudge_remandate,2026-08-05T00:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0000,holdout,retry_scheduled,2026-08-03T14:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0002,holdout,nudge_update_method,2026-08-06T09:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0005,holdout,nudge_remandate,2026-08-04T21:00:00,+5 days from failure,5,2.0,"promise kept, recovered on day 2",False,Customer fulfilled payment within 5-day window (Day 2). Full amount collected.
+holdout-0009,holdout,nudge_update_method,2026-08-04T08:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0011,holdout,retry_scheduled,2026-08-10T14:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0018,holdout,nudge_remandate,2026-08-19T04:00:00,+5 days from failure,5,2.0,"promise kept, recovered on day 2",False,Customer fulfilled payment within 5-day window (Day 2). Full amount collected.
+holdout-0019,holdout,retry_scheduled,2026-08-15T22:00:00,+3 days from failure,3,1.0,"promise kept, recovered on day 1",False,Customer fulfilled payment within 3-day window (Day 1). Full amount collected.
+holdout-0021,holdout,nudge_update_method,2026-08-19T08:00:00,+5 days from failure,5,6.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0022,holdout,nudge_update_method,2026-08-14T11:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0023,holdout,nudge_update_method,2026-08-19T19:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0024,holdout,nudge_update_method,2026-08-09T05:00:00,+5 days from failure,5,11.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0025,holdout,retry_scheduled,2026-08-14T11:00:00,+3 days from failure,3,3.0,"promise kept, recovered on day 3",False,Customer fulfilled payment within 3-day window (Day 3). Full amount collected.
+holdout-0029,holdout,retry_scheduled,2026-08-06T16:00:00,+3 days from failure,3,3.0,"promise kept, recovered on day 3",False,Customer fulfilled payment within 3-day window (Day 3). Full amount collected.
+holdout-0030,holdout,nudge_update_method,2026-08-02T01:00:00,+5 days from failure,5,4.0,"promise kept, recovered on day 4",False,Customer fulfilled payment within 5-day window (Day 4). Full amount collected.
+holdout-0031,holdout,retry_scheduled,2026-08-11T02:00:00,+3 days from failure,3,4.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0032,holdout,retry_scheduled,2026-08-12T09:00:00,+3 days from failure,3,1.0,"promise kept, recovered on day 1",False,Customer fulfilled payment within 3-day window (Day 1). Full amount collected.
+holdout-0033,holdout,retry_scheduled,2026-08-14T06:00:00,+3 days from failure,3,4.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0034,holdout,retry_scheduled,2026-08-08T04:00:00,+3 days from failure,3,3.0,"promise kept, recovered on day 3",False,Customer fulfilled payment within 3-day window (Day 3). Full amount collected.
+holdout-0036,holdout,retry_scheduled,2026-08-06T17:00:00,+3 days from failure,3,1.0,"promise kept, recovered on day 1",False,Customer fulfilled payment within 3-day window (Day 1). Full amount collected.
+holdout-0038,holdout,nudge_update_method,2026-08-14T17:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0040,holdout,retry_scheduled,2026-08-12T10:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0041,holdout,nudge_update_method,2026-08-07T13:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0042,holdout,nudge_update_method,2026-08-16T01:00:00,+5 days from failure,5,4.0,"promise kept, recovered on day 4",False,Customer fulfilled payment within 5-day window (Day 4). Full amount collected.
+holdout-0046,holdout,nudge_update_method,2026-08-02T13:00:00,+5 days from failure,5,4.0,"promise kept, recovered on day 4",False,Customer fulfilled payment within 5-day window (Day 4). Full amount collected.
+holdout-0049,holdout,nudge_update_method,2026-08-16T21:00:00,+5 days from failure,5,4.0,"promise kept, recovered on day 4",False,Customer fulfilled payment within 5-day window (Day 4). Full amount collected.
+holdout-0051,holdout,nudge_update_method,2026-08-18T21:00:00,+5 days from failure,5,5.0,"promise kept, recovered on day 5",False,Customer fulfilled payment within 5-day window (Day 5). Full amount collected.
+holdout-0052,holdout,retry_scheduled,2026-08-18T05:00:00,+3 days from failure,3,3.0,"promise kept, recovered on day 3",False,Customer fulfilled payment within 3-day window (Day 3). Full amount collected.
+holdout-0053,holdout,retry_scheduled,2026-08-15T00:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0056,holdout,nudge_update_method,2026-08-18T13:00:00,+5 days from failure,5,3.0,"promise kept, recovered on day 3",False,Customer fulfilled payment within 5-day window (Day 3). Full amount collected.
+holdout-0058,holdout,nudge_update_method,2026-08-12T07:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0061,holdout,retry_scheduled,2026-08-13T06:00:00,+3 days from failure,3,3.0,"promise kept, recovered on day 3",False,Customer fulfilled payment within 3-day window (Day 3). Full amount collected.
+holdout-0062,holdout,nudge_remandate,2026-08-20T19:00:00,+5 days from failure,5,2.0,"promise kept, recovered on day 2",False,Customer fulfilled payment within 5-day window (Day 2). Full amount collected.
+holdout-0074,holdout,retry_scheduled,2026-08-14T05:00:00,+3 days from failure,3,6.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0075,holdout,retry_scheduled,2026-08-07T01:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0076,holdout,nudge_update_method,2026-08-20T21:00:00,+5 days from failure,5,3.0,"promise kept, recovered on day 3",False,Customer fulfilled payment within 5-day window (Day 3). Full amount collected.
+holdout-0077,holdout,nudge_update_method,2026-08-03T07:00:00,+5 days from failure,5,8.0,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0078,holdout,nudge_update_method,2026-08-03T18:00:00,+5 days from failure,5,3.0,"promise kept, recovered on day 3",False,Customer fulfilled payment within 5-day window (Day 3). Full amount collected.
+holdout-0081,holdout,retry_scheduled,2026-08-05T08:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0082,holdout,retry_scheduled,2026-08-11T00:00:00,+3 days from failure,3,3.0,"promise kept, recovered on day 3",False,Customer fulfilled payment within 3-day window (Day 3). Full amount collected.
+holdout-0084,holdout,nudge_remandate,2026-08-17T20:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0085,holdout,nudge_update_method,2026-08-11T07:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0090,holdout,retry_scheduled,2026-08-14T18:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0093,holdout,nudge_remandate,2026-08-07T08:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0095,holdout,retry_scheduled,2026-08-02T09:00:00,+3 days from failure,3,,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0096,holdout,retry_scheduled,2026-08-09T07:00:00,+3 days from failure,3,6.0,promise broken,True,"No payment within 3-day window — stopping further automated follow-up, escalating to write_off."
+holdout-0099,holdout,nudge_remandate,2026-08-05T21:00:00,+5 days from failure,5,,promise broken,True,"No payment within 5-day window — stopping further automated follow-up, escalating to write_off."

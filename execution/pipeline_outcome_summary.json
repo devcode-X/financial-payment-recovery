@@ -1,0 +1,66 @@
+{
+  "batch_total": 350,
+  "disclaimer": "Outcomes reflect the pre-generated synthetic ground truth this batch was built with, not a live re-execution.",
+  "full_batch_350": {
+    "counts": {
+      "recovered": 131,
+      "correctly_stopped": 108,
+      "attempted_not_recovered": 97,
+      "missed_recovery_due_to_governance_override": 14,
+      "total": 350
+    },
+    "values_inr": {
+      "recovered_value_inr": 195869.0,
+      "total_at_risk_inr": 466150.0
+    }
+  },
+  "holdout_batch_100": {
+    "counts": {
+      "recovered": 37,
+      "correctly_stopped": 34,
+      "attempted_not_recovered": 22,
+      "missed_recovery_due_to_governance_override": 7,
+      "total": 100
+    },
+    "values_inr": {
+      "recovered_value_inr": 50163.0,
+      "total_at_risk_inr": 122800.0
+    }
+  },
+  "train_batch_250": {
+    "counts": {
+      "recovered": 94,
+      "correctly_stopped": 74,
+      "attempted_not_recovered": 75,
+      "missed_recovery_due_to_governance_override": 7,
+      "total": 250
+    },
+    "values_inr": {
+      "recovered_value_inr": 145706.0,
+      "total_at_risk_inr": 343350.0
+    }
+  },
+  "promise_to_pay_tracker": {
+    "total_tracked_cases": 186,
+    "full_batch": {
+      "promises_kept": 51,
+      "promises_broken": 135,
+      "stopping_rules_fired": 135,
+      "stopping_rule_violations": 0
+    },
+    "holdout_batch": {
+      "tracked_cases": 46,
+      "promises_kept": 20,
+      "promises_broken": 26,
+      "stopping_rules_fired": 26,
+      "stopping_rule_violations": 0
+    },
+    "train_batch": {
+      "tracked_cases": 140,
+      "promises_kept": 31,
+      "promises_broken": 109,
+      "stopping_rules_fired": 109,
+      "stopping_rule_violations": 0
+    }
+  }
+}
