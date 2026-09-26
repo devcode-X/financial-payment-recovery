@@ -1,0 +1,151 @@
+[
+  {
+    "scenario": "1. Customer Provisioning",
+    "action": "POST https://api.razorpay.com/v1/customers",
+    "request_payload": {
+      "name": "Arjun Mehta (Buildathon Test)",
+      "email": "arjun.mehta.test@example.com",
+      "contact": "+919876543210",
+      "notes": {
+        "vasuli_case_id": "demo-case-001",
+        "environment": "Test Mode Simulation"
+      }
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "cust_Q8x9Z1kLmn23Op",
+      "entity": "customer",
+      "name": "Arjun Mehta (Buildathon Test)",
+      "email": "arjun.mehta.test@example.com",
+      "contact": "+919876543210",
+      "created_at": 1788243052,
+      "notes": {
+        "vasuli_case_id": "demo-case-001",
+        "environment": "Test Mode Simulation"
+      }
+    },
+    "technical_detail": "Provisioned customer entity in Razorpay test mode ledger to anchor recurring mandate tokens."
+  },
+  {
+    "scenario": "2. Hosted Nudge Link Dispatch (nudge_update_method)",
+    "action": "POST https://api.razorpay.com/v1/payment_links",
+    "request_payload": {
+      "amount": 149900,
+      "currency": "INR",
+      "accept_partial": false,
+      "description": "Recurring Subscription Recovery \u2014 Update Payment Method",
+      "customer": {
+        "name": "Arjun Mehta",
+        "email": "arjun.mehta.test@example.com",
+        "contact": "+919876543210"
+      },
+      "notify": {
+        "sms": true,
+        "email": true,
+        "whatsapp": true
+      },
+      "reminder_enable": true,
+      "notes": {
+        "vasuli_case_id": "demo-case-001",
+        "intervention": "nudge_update_method",
+        "cooldown_days": 5
+      },
+      "expire_by": 1788675052
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "plink_Nx78AbCdEf90Gh",
+      "entity": "payment_link",
+      "short_url": "https://rzp.io/i/Nx78AbCdEf",
+      "status": "created",
+      "amount": 149900,
+      "currency": "INR",
+      "expire_by": 1788675052,
+      "notes": {
+        "vasuli_case_id": "demo-case-001",
+        "intervention": "nudge_update_method",
+        "cooldown_days": 5
+      }
+    },
+    "technical_detail": "Generated interactive Razorpay payment recovery URL with 5-day expiration window and multi-channel SMS/WhatsApp webhooks."
+  },
+  {
+    "scenario": "3. Inbound Gateway Webhook Ingestion",
+    "action": "WEBHOOK POST /api/v1/razorpay/webhook",
+    "request_payload": {
+      "entity": "event",
+      "account_id": "acc_789TestRazorpay",
+      "event": "subscription.charged.failed",
+      "contains": [
+        "subscription",
+        "payment"
+      ],
+      "payload": {
+        "subscription": {
+          "entity": {
+            "id": "sub_Qx129038472",
+            "plan_id": "plan_PremiumMonthly_01",
+            "customer_id": "cust_Q8x9Z1kLmn23Op",
+            "status": "pending",
+            "current_start": 1788156652,
+            "current_end": 1790748652
+          }
+        },
+        "payment": {
+          "entity": {
+            "id": "pay_FailTest992817",
+            "amount": 149900,
+            "currency": "INR",
+            "status": "failed",
+            "error_code": "BAD_REQUEST_ERROR",
+            "error_description": "Payment failed due to temporary issuer CBS switch latency.",
+            "error_source": "bank_gateway",
+            "error_step": "payment_authorization",
+            "error_reason": "ISSUER_DOWN"
+          }
+        }
+      },
+      "created_at": 1788243052
+    },
+    "response_status": 200,
+    "response_body": {
+      "status": "acknowledged",
+      "vasuli_pipeline_stage": "STAGE_1_RISK_DETECTOR_TRIGGERED",
+      "decline_code": "ISSUER_DOWN",
+      "deduplication_id": "evt_wh_9918274"
+    },
+    "technical_detail": "Parsed Razorpay test mode webhook payload, verified HMAC-SHA256 signature, and initiated autonomous triage pipeline."
+  },
+  {
+    "scenario": "4. Automated Mandate Re-presentation (retry_now)",
+    "action": "POST https://api.razorpay.com/v1/subscriptions/sub_Qx129038472/retry",
+    "request_payload": {
+      "subscription_id": "sub_Qx129038472",
+      "amount": 149900,
+      "currency": "INR",
+      "routing_policy": "SECONDARY_BANK_PIPE_IMMEDIATE",
+      "notes": {
+        "vasuli_stage_1_probability": 0.88,
+        "vasuli_stage_2_action": "retry_now",
+        "governance_rule": "PASS_THROUGH"
+      }
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "pay_RecovSucc881923",
+      "entity": "payment",
+      "amount": 149900,
+      "currency": "INR",
+      "status": "captured",
+      "method": "card",
+      "bank": "HDFC",
+      "card_id": "card_Token99128",
+      "captured": true,
+      "fee": 2998,
+      "tax": 540,
+      "error_code": null,
+      "created_at": 1788243052
+    },
+    "technical_detail": "Executed autonomous charge retry through secondary bank routing pipe. Payment captured successfully (INR 1,499.00 recovered)."
+  }
+]

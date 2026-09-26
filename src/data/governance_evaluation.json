@@ -1,0 +1,21 @@
+{
+  "n_holdout_records": 100,
+  "compliance_checks": {
+    "retry_ceiling_violations": 0,
+    "closed_account_violations": 0,
+    "low_confidence_guard_violations": 0,
+    "all_compliance_checks_passed": true
+  },
+  "override_counts": {
+    "hard_stop_closed": 19,
+    "retry_ceiling": 4,
+    "low_confidence_guard": 10,
+    "none_pass_through": 67
+  },
+  "train_override_counts": {
+    "hard_stop_closed": 54,
+    "retry_ceiling": 12,
+    "low_confidence_guard": 0,
+    "none_pass_through": 184
+  }
+}
