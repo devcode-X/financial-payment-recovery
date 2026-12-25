@@ -49,7 +49,7 @@ Every metric below is read directly from evaluation artifacts in this repository
 |:---|:---|:---:|:---|
 | **Stage 1: Risk Detector** | Precision (Holdout N=100) | **63.64%** | `risk_detector/holdout_evaluation.json` |
 | | Recall | **63.64%** | TP=28, FN=16 |
-| | F1-Score | **65.17%** | Harmonic mean |
+| | F1-Score | **63.64%** | Harmonic mean |
 | | ROC-AUC | **0.7549** | Rank discrimination |
 | | 5-Fold CV F1 (Train N=250) | **0.6558 ± 0.0575** | AUC: 0.8134 ± 0.0569 |
 | **Stage 2: Root-Cause Diagnoser** | Deterministic Rule Verification | **100%** | 86/86 holdout cases |
