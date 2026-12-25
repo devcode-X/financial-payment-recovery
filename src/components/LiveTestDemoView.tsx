@@ -132,7 +132,7 @@ export const LiveTestDemoView: React.FC = () => {
         <div className="case-panel" style={{ backgroundColor: '#0F172A', borderColor: '#334155' }}>
           <div className="case-panel-title" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8px', borderBottomColor: '#1E293B' }}>
             <span style={{ color: '#E2E8F0' }}>Local replay log</span>
-            <span className="mono" style={{ fontSize: '10px', color: '#94A3B8' }}>Real-Time Webhook / API Log</span>
+            <span className="mono" style={{ fontSize: '10px', color: '#94A3B8' }}>Replay events</span>
           </div>
           <div style={{ maxHeight: '100px', overflowY: 'auto', display: 'flex', flexDirection: 'column', gap: '3px', fontFamily: 'monospace', fontSize: '11px' }}>
             {activeConsoleLogs.map((log, lIdx) => (

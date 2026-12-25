@@ -10,6 +10,10 @@ const evalData = holdoutEvalData as HoldoutEvaluation;
 const govData = governanceEvalData as GovernanceEvaluation;
 const pipeData = pipelineOutcomeData as PipelineOutcomeSummary;
 
+const counts = pipelineOutcomeData.full_batch_350.counts;
+const accounted = counts.recovered + counts.correctly_stopped +
+  counts.attempted_not_recovered + counts.missed_recovery_due_to_governance_override;
+
 export const LandingPage: React.FC = () => {
   useEffect(() => {
     document.title = 'Vasuli — Autonomous Subscription Recovery Operations';
@@ -21,11 +25,11 @@ export const LandingPage: React.FC = () => {
       <section className="landing-hero">
         <div className="landing-hero-badge">
           <span className="landing-badge-dot" />
-          <span>POLICY-GOVERNED SUBSCRIPTION RECOVERY FOR INDIAN PAYMENTS</span>
+          <span>SIMULATION · SYNTHETIC DATA · NO PAYMENTS SENT</span>
         </div>
 
         <h1 className="landing-hero-title">
-          Autonomous Payment Recovery That Protects Customer Trust
+          Explore subscription recovery decisions
         </h1>
 
         <p className="landing-hero-lead">
@@ -64,17 +68,17 @@ export const LandingPage: React.FC = () => {
       {/* Proof Strip: 100% Dynamic from Source JSON */}
       <section className="landing-proof-section">
         <div className="landing-section-header">
-          <span className="landing-section-eyebrow">VERIFIED RECOVERY BENCHMARKS</span>
-          <h2 className="landing-section-heading">Independently Audited Pipeline Results</h2>
+          <span className="landing-section-eyebrow">SYNTHETIC TEST BATCH</span>
+          <h2 className="landing-section-heading">Recorded simulation results</h2>
           <p className="landing-section-sub">
-            All metrics below trace directly to independently verified artifacts in the repository with zero manual restatements.
+            These results use synthetic cases. The displayed amounts represent simulated recoveries.
           </p>
         </div>
 
         <div className="landing-proof-grid">
           {/* Metric 1 */}
           <div className="proof-card">
-            <div className="proof-card-label">Total Recovered Value</div>
+            <div className="proof-card-label">Simulated recovery value</div>
             <div className="proof-card-value mono" style={{ color: 'var(--status-recovered)' }}>
               {formatINR(pipeData.full_batch_350.values_inr.recovered_value_inr)}
             </div>
@@ -118,13 +122,13 @@ export const LandingPage: React.FC = () => {
           <div className="proof-card">
             <div className="proof-card-label">Replay Accountability</div>
             <div className="proof-card-value mono" style={{ color: 'var(--ink-primary)' }}>
-              {pipeData.full_batch_350.counts.total} / {pipeData.full_batch_350.counts.total}
+              {accounted} / {counts.total}
             </div>
             <div className="proof-card-meta mono">
-              132 rec + 107 stopped + 98 att + 13 ovr
+              {counts.recovered} recovered · {counts.correctly_stopped} stopped · {counts.attempted_not_recovered} unsuccessful · {counts.missed_recovery_due_to_governance_override} missed
             </div>
             <div className="proof-card-source mono">
-              100% mathematical reconciliation
+              {accounted === counts.total ? 'Counts match batch size' : 'Check outcome counts'}
             </div>
           </div>
         </div>
@@ -219,7 +223,7 @@ export const LandingPage: React.FC = () => {
               </div>
               <h3 className="pipeline-stage-title">Razorpay Test-Mode Dispatch</h3>
               <p className="pipeline-stage-desc">
-                Interventions execute via genuine Razorpay payment link APIs, smart re-debits, or mandate re-authorizations with verified idempotency keys.
+                Inspect redacted test scenarios locally. The dashboard cannot initiate payments.
               </p>
               <div className="pipeline-stage-stat mono">
                 Verified API Trace Replay
