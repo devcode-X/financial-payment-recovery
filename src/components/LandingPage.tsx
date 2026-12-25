@@ -30,7 +30,7 @@ export const LandingPage: React.FC = () => {
           <span className="landing-section-eyebrow">SYNTHETIC TEST BATCH</span>
           <h2 className="landing-section-heading">Recorded simulation results</h2>
           <p className="landing-section-sub">
-            These results use synthetic cases. The displayed amounts represent simulated recoveries.
+            Frozen replay of synthetic cases. The live model was fitted separately. Eight of 100 holdout scores differ by up to four percentage points.
           </p>
         </div>
 

@@ -10,7 +10,7 @@ The endpoint uses 150 gradient boosted trees trained on 250 synthetic rows. Scor
 
 Run `python risk_detector/export_ensemble.py` with scikit-learn 1.6.1, pandas 2.2.3, NumPy 2.2.6 and FastAPI with Pydantic 2 to refit on the training CSV and compare the portable model against scikit-learn on all 350 rows. This verifies numerical parity only. The [deployment manifest](https://github.com/devcode-X/AI-STUDY-ASSISTANT/blob/main/fetch_models.py) pins the API and JSON model by commit and checksum.
 
-The remaining pipeline documentation describes the original development experiments. The control room and replay pages use recorded data.
+The archived replay and the hosted model are separate fits. Eight of the 100 holdout scores differ by up to four percentage points. For example, holdout-0051 changes from 49.8% to 53.8%. The recorded metrics below refer to the archived files. The remaining pipeline documentation describes the original development experiments. The control room and replay pages use recorded data.
 
 ## Run the dashboard
 
@@ -47,17 +47,17 @@ Every metric below is read directly from evaluation artifacts in this repository
 
 | Pipeline Stage | Metric | Value | Source |
 |:---|:---|:---:|:---|
-| **Stage 1: Risk Detector** | Precision (Holdout N=100) | **64.44%** | `risk_detector/holdout_evaluation.json` |
-| | Recall | **65.91%** | TP=29, FN=15 |
+| **Stage 1: Risk Detector** | Precision (Holdout N=100) | **63.64%** | `risk_detector/holdout_evaluation.json` |
+| | Recall | **63.64%** | TP=28, FN=16 |
 | | F1-Score | **65.17%** | Harmonic mean |
-| | ROC-AUC | **0.7553** | Rank discrimination |
-| | 5-Fold CV F1 (Train N=250) | **0.6558 ± 0.0575** | AUC: 0.8134 ± 0.0568 |
+| | ROC-AUC | **0.7549** | Rank discrimination |
+| | 5-Fold CV F1 (Train N=250) | **0.6558 ± 0.0575** | AUC: 0.8134 ± 0.0569 |
 | **Stage 2: Root-Cause Diagnoser** | Deterministic Rule Verification | **100%** | 86/86 holdout cases |
 | | Generic Decline Accuracy | **33.33% Holdout** | 3/9 cases; 10/19 train |
 | **Stage 3: Governance Gate** | Policy Violations | **0 Breaches** | 100% compliance |
 | | Closed Account Hard Stops | **19 Holdout / 54 Train** | `agent/governance_evaluation.json` |
-| **Stage 4: Pipeline Execution** | Recovered Value | **₹53,162 Holdout / ₹1,98,868 Full** | `execution/pipeline_outcome_summary.json` |
-| | Recovered Cases | **38 Holdout / 132 Full** | Out of 100 / 350 |
+| **Stage 4: Pipeline Execution** | Recovered Value | **₹50,163 Holdout / ₹1,95,869 Full** | `execution/pipeline_outcome_summary.json` |
+| | Recovered Cases | **37 Holdout / 131 Full** | Out of 100 / 350 |
 | **Stage 5: Promise-to-Pay** | Stopping Rule Compliance | **0 Violations** | 100% compliance |
 
 > *Pipeline execution outcomes reflect pre-generated synthetic ground truth, not a live payment network re-execution.*
@@ -113,7 +113,7 @@ flowchart TD
 
 | View | Route | Purpose |
 |:---|:---|:---|
-| **Executive Landing** | `/` | High-level KPIs: ₹1,98,868 recovered, 0 breaches, 100% rule-verification |
+| **Executive Landing** | `/` | High-level KPIs: ₹1,95,869 recovered, 0 breaches, 100% rule-verification |
 | **Batch Overview** | `/batch-overview` | Command center with filters, decline breakdowns, and 350-case ledger |
 | **Exception Audit** | `/exceptions` | Isolates pipeline divergence cases with trace inspection |
 | **Case Detail** | `/case/:recordId` | Full Stage 1–5 audit chain with Gemini LLM trace |
@@ -136,7 +136,7 @@ Production systems encounter bugs. We document four real failures found during d
 - **Fix**: Enforced `python-dotenv`, connected to live `models/gemini-3.5-flash-lite`, all exceptions → `escalate_human_review`
 
 ### Post-Mortem 3 — Intermediate Cache Desync
-- **Bug**: Holdout recovered value reported as **₹45,955** instead of actual **₹53,162** (₹7,207 gap)
+- **Bug**: Holdout recovered value reported as **₹45,955** instead of actual **₹50,163** (₹7,207 gap)
 - **Fix**: Removed intermediate JSON caching; execution tracker reads directly from source CSVs via Pandas
 
 ### Post-Mortem 4 — In-Sample Leakage in Training Governance
@@ -149,7 +149,7 @@ Production systems encounter bugs. We document four real failures found during d
 
 Unlike many AI demos reporting 95%+ metrics via training-set evaluation:
 
-- **64.44% precision** on unseen holdout — real-world performance
+- **63.64% precision** on the recorded synthetic holdout
 - **33.33% accuracy** on ambiguous generic decline diagnosis — not inflated
 - **0 compliance breaches** — hard governance enforced
 

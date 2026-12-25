@@ -30,3 +30,16 @@
 .comparisons{margin-top:26px}.comparisons div{border-bottom:1px solid #ffffff2b;padding:12px 0;font-size:14px;text-transform:capitalize}.comparisons b{color:#77e3bd}
 @media(max-width:800px){.scenario-grid{grid-template-columns:minmax(0,1fr)}.scenario{margin:24px auto}.landing-nav-header .landing-nav-inner{padding:12px;gap:8px}.landing-nav-links .landing-nav-link,.landing-nav-header .landing-tagline{display:none}.landing-nav-header .landing-enter-btn{font-size:12px;padding:10px}.scenario-inputs{gap:12px}.score-panel{min-height:310px}}
 @media(max-width:450px){.scenario-inputs label:nth-child(-n+2){grid-column:span 2}.scenario input,.scenario select{font-size:16px}.scenario label{font-size:13px}}
+.landing-container .landing-pipeline-section{width:100%}
+@media(max-width:900px){
+ .landing-container .landing-proof-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .landing-container .landing-comparison-grid{grid-template-columns:minmax(0,1fr)}
+ .landing-container .pipeline-flow-container{flex-direction:column;overflow-x:visible}
+ .landing-container .pipeline-stage-box{min-width:0}
+ .landing-container .pipeline-connector svg{transform:rotate(90deg)}
+}
+@media(max-width:450px){
+ .landing-container .landing-proof-grid{grid-template-columns:minmax(0,1fr)}
+ .landing-container :is(.landing-proof-section,.landing-pipeline-section,.landing-comparison-section){padding:40px 16px}
+ .landing-container .landing-methodology-teaser{padding:28px 20px}
+}
