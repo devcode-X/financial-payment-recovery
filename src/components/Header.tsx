@@ -53,11 +53,11 @@ export const Header: React.FC<HeaderProps> = ({
       {/* Contextual Top Banner (Reference Mode vs Live Predictions) */}
       <div className={`reference-banner ${isHoldout ? 'live-banner' : ''}`}>
         <span className="reference-banner-tag">
-          {isHoldout ? 'LIVE AGENT PREDICTIONS' : 'REFERENCE MODE'}
+          {isHoldout ? 'HOLDOUT REPLAY' : 'REFERENCE MODE'}
         </span>
         <span>
           {isHoldout
-            ? 'Live Agent Pipeline — Stage 1 (Risk Detector) + Stage 2 (Root-Cause Diagnoser) + Stage 3 (Governance Gate) evaluated on unseen Holdout batch.'
+            ? 'Recorded pipeline — Stage 1 (Risk Detector) + Stage 2 (Root-Cause Diagnoser) + Stage 3 (Governance Gate) evaluated on unseen Holdout batch.'
             : 'Reference Mode — Ground-truth benchmarks logged for baseline comparison (In-sample training leakage prevented).'}
         </span>
       </div>
@@ -83,7 +83,7 @@ export const Header: React.FC<HeaderProps> = ({
             <span>Public Front Door</span>
           </Link>
 
-          <span className="env-badge live-dot">Razorpay Test Mode</span>
+          <span className="env-badge live-dot">Simulation only</span>
 
           <button
             type="button"
@@ -135,7 +135,7 @@ export const Header: React.FC<HeaderProps> = ({
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
             </svg>
-            <span>Live Test Demo</span>
+            <span>Replay demo</span>
           </NavLink>
 
           <NavLink

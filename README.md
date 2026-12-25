@@ -1,5 +1,11 @@
 # 💳 Vasuli — Autonomous Financial Payment Recovery Engine
 
+## Run the dashboard
+
+Use Node 22. From the repository root run `npm ci`, then `npm run dev` and open the local Vite address. Run `npm run build` to type-check and build the dashboard. Static hosts should serve `dist` and rewrite client routes to `index.html`.
+
+**Replay mode.** The browser reads bundled data. It sends no payments, makes no live gateway calls and displays simulated delays. Review the bundled datasets and traces for redistribution rights and private information before public hosting. Never place payment credentials in browser code.
+
 > **An AI-powered operations control room for recovering failed recurring subscription payments on Indian payment infrastructure (UPI Autopay, e-NACH, Razorpay)**
 
 [![Author](https://img.shields.io/badge/Author-Devansh%20Awasthi-6D28D9?style=flat-square)](https://github.com/devcode-X)

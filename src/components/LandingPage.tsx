@@ -46,7 +46,7 @@ export const LandingPage: React.FC = () => {
             <span>Explore Methodology &amp; Post-Mortems</span>
           </Link>
           <Link to="/demo" className="landing-cta-ghost">
-            <span>Live Test Demo</span>
+            <span>Replay demo</span>
           </Link>
         </div>
 
@@ -173,7 +173,7 @@ export const LandingPage: React.FC = () => {
               </div>
               <h3 className="pipeline-stage-title">Rule Engine + Gemini Flash</h3>
               <p className="pipeline-stage-desc">
-                Deterministic routing for known decline codes (100% verified), combined with live Gemini 3.5 Flash Lite reasoning for ambiguous generic bank declines.
+                Inspect recorded decisions for known decline codes and ambiguous bank responses.
               </p>
               <div className="pipeline-stage-stat mono">
                 86/86 Deterministic verified
@@ -373,7 +373,7 @@ export const LandingPage: React.FC = () => {
               <div className="footer-links-title">Product</div>
               <Link to="/batch" className="footer-link">Batch Overview</Link>
               <Link to="/exceptions" className="footer-link">Exception Audit</Link>
-              <Link to="/demo" className="footer-link">Live Test Demo</Link>
+              <Link to="/demo" className="footer-link">Replay demo</Link>
             </div>
             <div>
               <div className="footer-links-title">Engineering</div>

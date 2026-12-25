@@ -1,3 +1,4 @@
+import Papa from 'papaparse';
 import { RecoveryCase } from '../types/recovery';
 
 export function exportCasesToCSV(cases: RecoveryCase[], filename = 'vasuli_audit_manifest.csv'): void {
@@ -41,10 +42,9 @@ export function exportCasesToCSV(cases: RecoveryCase[], filename = 'vasuli_audit
     c.failure_timestamp
   ]);
 
-  const csvContent = [
-    headers.join(','),
-    ...rows.map(row => row.map(cell => `"${String(cell).replace(/"/g, '""')}"`).join(','))
-  ].join('\n');
+  const csvContent = Papa.unparse({ fields: headers, data: rows }, {
+    escapeFormulae: /^[\s]*[=+@-]|^[\t\r]/,
+  });
 
   const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
   const link = document.createElement('a');
@@ -55,6 +55,7 @@ export function exportCasesToCSV(cases: RecoveryCase[], filename = 'vasuli_audit
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
 export function exportCasesToJSON(cases: RecoveryCase[], filename = 'vasuli_audit_ledger.json'): void {
@@ -68,4 +69,5 @@ export function exportCasesToJSON(cases: RecoveryCase[], filename = 'vasuli_audi
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
 }

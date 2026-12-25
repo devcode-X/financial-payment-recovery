@@ -171,7 +171,7 @@ const LiveDemoScreen: React.FC = () => {
               API BASE: https://api.razorpay.com/v1
             </span>
           </div>
-          <h1 className="page-elevation-title">Razorpay Test-Mode Gateway &amp; Live Replay</h1>
+          <h1 className="page-elevation-title">Recorded payment replay</h1>
           <p className="page-elevation-desc">
             Interactive test harness executing genuine request/response flows against Razorpay Test-Mode APIs.
           </p>
