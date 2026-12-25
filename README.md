@@ -1,8 +1,10 @@
 # 💳 Vasuli — Autonomous Financial Payment Recovery Engine
 
+[Open the dashboard](https://devcode-x.github.io/financial-payment-recovery/)
+
 ## Run the dashboard
 
-Use Node 22. From the repository root run `npm ci`, then `npm run dev` and open the local Vite address. Run `npm run build` to type-check and build the dashboard. Static hosts should serve `dist` and rewrite client routes to `index.html`.
+Use Node 22. From the repository root run `npm ci`, then `npm run dev` and open the local Vite address. Run `npm run build` to type-check and build the dashboard. Static hosts can serve `dist` directly. Hash routing keeps nested pages refreshable under a repository path.
 
 **Replay mode.** The browser reads bundled data. It sends no payments, makes no live gateway calls and displays simulated delays. Review the bundled datasets and traces for redistribution rights and private information before public hosting. Never place payment credentials in browser code.
 
@@ -293,3 +295,7 @@ GitHub: [@devcode-X](https://github.com/devcode-X)
 ---
 
 *Built for Indian financial infrastructure. Engineered for production-grade honesty.*
+
+## Publishing dashboard updates
+
+GitHub Pages serves the static build from main under docs. After running npm run build, replace only docs/assets and docs/index.html with the corresponding dist outputs. Preserve the architecture notes in docs. Check public traces for personal data before publishing.

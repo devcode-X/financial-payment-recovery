@@ -55,11 +55,11 @@ export const CaseDetailView: React.FC<CaseDetailViewProps> = ({
             &larr; Back
           </button>
           <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '12.5px' }}>
-            <a href="/batch" style={{ color: 'var(--accent-primary)', textDecoration: 'none', fontWeight: 500 }}>
+            <a href="#/batch" style={{ color: 'var(--accent-primary)', textDecoration: 'none', fontWeight: 500 }}>
               Batch Overview
             </a>
             <span style={{ color: 'var(--ink-disabled)' }}>/</span>
-            <a href="/exceptions" style={{ color: 'var(--ink-secondary)', textDecoration: 'none' }}>
+            <a href="#/exceptions" style={{ color: 'var(--ink-secondary)', textDecoration: 'none' }}>
               Exception Audit
             </a>
             <span style={{ color: 'var(--ink-disabled)' }}>/</span>

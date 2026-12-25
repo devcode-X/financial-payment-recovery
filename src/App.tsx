@@ -1,5 +1,5 @@
 import React, { useState, useMemo, useEffect } from 'react';
-import { BrowserRouter, Routes, Route, useNavigate, useLocation } from 'react-router-dom';
+import { HashRouter, Routes, Route, useNavigate, useLocation } from 'react-router-dom';
 import datasetRaw from './data/dataset.json';
 import { RecoveryCase, DatasetPartition, DeclineReasonCode } from './types/recovery';
 import { computePartitionMetrics, filterByPartition } from './utils/metrics';
@@ -309,9 +309,9 @@ const AppContent: React.FC = () => {
 
 export const App: React.FC = () => {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <AppContent />
-    </BrowserRouter>
+    </HashRouter>
   );
 };
 
