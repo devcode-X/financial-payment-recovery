@@ -1,0 +1,32 @@
+.scenario{width:min(1140px,92%);margin:44px auto;color:#192139;text-align:left}
+.scenario-title,.lab-links,.comparisons div{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.scenario strong,.scenario a,.score-panel h2{display:flex;align-items:center;gap:8px}
+.scenario strong{font:600 12px/1.5 'JetBrains Mono',monospace;letter-spacing:1.4px;color:#603ac4}
+.scenario h1{font-size:clamp(34px,4.5vw,62px);letter-spacing:-.06em;line-height:1.12;margin:10px 0}
+.scenario p{font-size:16px;color:#505c71;line-height:1.55}
+.scenario a{color:#5b2abd;text-decoration:none;font-size:14px;font-weight:600}
+.scenario a:hover{text-decoration:underline}
+.scenario-grid{margin:28px 0;display:grid;grid-template-columns:1.15fr 1fr;gap:20px}
+.scenario form,.score-panel{border-radius:22px;padding:clamp(18px,3vw,34px);min-width:0}
+.scenario form{background:white;border:1px solid #dde0ec;box-shadow:0 6px 20px #0e192509}
+.scenario fieldset{min-width:0;padding:0;border:0;margin:0}
+.scenario legend,.scenario label{font-size:14px;font-weight:600}
+.presets{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 22px}
+.scenario button{border:0;border-radius:9px;cursor:pointer;font:inherit;font-size:13px;font-weight:600}
+.presets button{padding:10px 12px;color:#5731a3;background:#f1ebff}
+.scenario button:hover{filter:brightness(.94)}.scenario button:disabled{cursor:wait}
+.scenario-inputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.scenario input,.scenario select{width:100%;color:#1a2334;font:inherit;font-weight:400;padding:11px 9px;margin-top:6px;display:block;background:#fafafd;border:1px solid #cbd1e2;border-radius:8px;text-transform:capitalize}
+.scenario :focus-visible{outline:3px solid #9775ff;outline-offset:2px}
+.score-case{width:100%;padding:15px;margin:20px 0 12px;background:#6436d3;color:white;font-size:16px}
+.scenario form p{font-size:13px}
+.score-panel{background:radial-gradient(ellipse at 105% -5%,#5739af,transparent 63%),#191934;color:white;display:flex;flex-direction:column;align-items:stretch}
+.score-panel strong{color:#c9beff}
+.score-number{font-size:clamp(64px,7vw,96px);font-weight:600;letter-spacing:-.07em;margin:20px 0 10px;line-height:1.2;font-variant-numeric:tabular-nums}
+.score-panel progress{width:100%;accent-color:#77e3bd;height:15px}
+.score-panel h2{margin:30px 0 8px;font-size:20px;letter-spacing:-.03em}
+.score-panel p{font-size:15px;color:#d6daf1}
+.score-panel p:last-child{margin-top:auto;padding-top:26px;font-size:13px;color:#bdc4e3}
+.comparisons{margin-top:26px}.comparisons div{border-bottom:1px solid #ffffff2b;padding:12px 0;font-size:14px;text-transform:capitalize}.comparisons b{color:#77e3bd}
+@media(max-width:800px){.scenario-grid{grid-template-columns:minmax(0,1fr)}.scenario{margin:24px auto}.landing-nav-header .landing-nav-inner{padding:12px;gap:8px}.landing-nav-links .landing-nav-link,.landing-nav-header .landing-tagline{display:none}.landing-nav-header .landing-enter-btn{font-size:12px;padding:10px}.scenario-inputs{gap:12px}.score-panel{min-height:310px}}
+@media(max-width:450px){.scenario-inputs label:nth-child(-n+2){grid-column:span 2}.scenario input,.scenario select{font-size:16px}.scenario label{font-size:13px}}

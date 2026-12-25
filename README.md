@@ -1,6 +1,16 @@
 # 💳 Vasuli — Autonomous Financial Payment Recovery Engine
 
-[Open the dashboard](https://devcode-x.github.io/financial-payment-recovery/)
+[Run the live simulator](https://devcode-x.github.io/financial-payment-recovery/) · [Recorded dashboard](https://devcode-x.github.io/financial-payment-recovery/#/batch) · [API health](https://devcodex-ai.onrender.com/health)
+
+## Hosted prediction lab
+
+Choose **Issuer outage** and run the model, then compare **Closed account**. Each submission sends eight fictional scenario fields to `POST https://devcodex-ai.onrender.com/api/vasuli`. The last three scores stay in tab memory. The shared free instance can take a minute to start or return 429 while busy.
+
+The endpoint uses 150 gradient boosted trees trained on 250 synthetic rows. Scores are illustrative and uncalibrated. Separate simulation rules flag closed accounts, blocked cards, suspected fraud and revoked mandates regardless of model score. There is no payment execution, external messaging or live LLM call in this endpoint. Never submit customer information.
+
+Run `python risk_detector/export_ensemble.py` with scikit-learn 1.6.1, pandas 2.2.3, NumPy 2.2.6 and FastAPI with Pydantic 2 to refit on the training CSV and compare the portable model against scikit-learn on all 350 rows. This verifies numerical parity only. The [deployment manifest](https://github.com/devcode-X/AI-STUDY-ASSISTANT/blob/main/fetch_models.py) pins the API and JSON model by commit and checksum.
+
+The remaining pipeline documentation describes the original development experiments. The control room and replay pages use recorded data.
 
 ## Run the dashboard
 

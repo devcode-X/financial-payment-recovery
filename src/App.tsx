@@ -61,9 +61,9 @@ const BatchOverviewScreen: React.FC<BatchOverviewProps> = ({
       <div className="page-elevation-header">
         <div className="page-elevation-left">
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-            <span className="status-pill status-recovered">LIVE OPERATIONS</span>
+            <span className="status-pill status-recovered">RECORDED SIMULATION</span>
             <span className="mono" style={{ fontSize: '11px', color: 'var(--ink-muted)' }}>
-              RECOVERY VELOCITY ACTIVE
+              SYNTHETIC CASES
             </span>
           </div>
           <h1 className="page-elevation-title">Batch Recovery Overview</h1>

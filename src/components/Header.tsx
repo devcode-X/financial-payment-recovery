@@ -26,7 +26,7 @@ export const Header: React.FC<HeaderProps> = ({
             <div className="brand-logo">V</div>
             <div className="landing-brand-text">
               <span className="brand-name">Vasuli</span>
-              <span className="landing-tagline">Autonomous Recovery</span>
+              <span className="landing-tagline">Recovery simulator</span>
             </div>
           </Link>
 
@@ -80,7 +80,7 @@ export const Header: React.FC<HeaderProps> = ({
               <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
               <polyline points="9 22 9 12 15 12 15 22" />
             </svg>
-            <span>Public Front Door</span>
+            <span>Live simulator</span>
           </Link>
 
           <span className="env-badge live-dot">Simulation only</span>

@@ -1,3 +1,4 @@
+import { ScenarioLab } from './ScenarioLab';
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import holdoutEvalData from '../data/holdout_evaluation.json';
@@ -21,49 +22,7 @@ export const LandingPage: React.FC = () => {
 
   return (
     <div className="landing-container">
-      {/* Hero Section */}
-      <section className="landing-hero">
-        <div className="landing-hero-badge">
-          <span className="landing-badge-dot" />
-          <span>SIMULATION · SYNTHETIC DATA · NO PAYMENTS SENT</span>
-        </div>
-
-        <h1 className="landing-hero-title">
-          Explore subscription recovery decisions
-        </h1>
-
-        <p className="landing-hero-lead">
-          Stop burning customer relationships with blind retry loops that trigger bank fraud flags.
-          <strong> Vasuli</strong> combines machine learning recoverability scoring, Gemini LLM root-cause
-          diagnosis for ambiguous bank declines, and strict governance safety gates that halt retries before
-          issuer card caps and regulatory penalties hit.
-        </p>
-
-        <div className="landing-hero-actions">
-          <Link to="/batch" className="landing-cta-primary">
-            <span>Enter Control Room</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
-              <path d="M5 12h14M12 5l7 7-7 7" />
-            </svg>
-          </Link>
-          <Link to="/methodology" className="landing-cta-secondary">
-            <span>Explore Methodology &amp; Post-Mortems</span>
-          </Link>
-          <Link to="/demo" className="landing-cta-ghost">
-            <span>Replay demo</span>
-          </Link>
-        </div>
-
-        <div className="landing-supported-stack">
-          <span className="landing-stack-label">Architected for Indian Recurring Payment Infrastructure:</span>
-          <div className="landing-stack-pills">
-            <span className="stack-pill">UPI Autopay</span>
-            <span className="stack-pill">e-NACH Mandates</span>
-            <span className="stack-pill">RBI Card Tokenization</span>
-            <span className="stack-pill">Razorpay Subscriptions</span>
-          </div>
-        </div>
-      </section>
+      <ScenarioLab />
 
       {/* Proof Strip: 100% Dynamic from Source JSON */}
       <section className="landing-proof-section">
